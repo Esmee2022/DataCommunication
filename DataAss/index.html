@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Data Communication Assignment portfolio website by Esther Bimpong.">
+  <title>Data Communication Assignment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Fixed navigation with active section tracking. -->
+  <header class="site-header" id="top">
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="brand tilt-item" href="#home" data-tilt>
+        <span class="brand-mark">DC</span>
+        <span>Data Communication</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links">
+        <a class="nav-link tilt-item active" href="#home" data-tilt>Home</a>
+        <a class="nav-link tilt-item" href="#topics" data-tilt>Topics</a>
+        <a class="nav-link tilt-item" href="#topic-details" data-tilt>Details</a>
+        <a class="nav-link tilt-item" href="#telegraph" data-tilt>Telegraph</a>
+        <a class="nav-link tilt-item" href="#inspiration" data-tilt>Inspiration</a>
+        <a class="nav-link tilt-item" href="#resources" data-tilt>Resources</a>
+        <button class="theme-toggle tilt-item" type="button" data-theme-toggle data-tilt aria-label="Switch to dark mode">
+          <span class="theme-icon">D</span>
+          <span class="theme-text">Dark</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero section with parallax background and animated entrance content. -->
+    <section class="hero section" id="home" data-section>
+      <div class="parallax-layer" aria-hidden="true">
+        <span class="shape shape-one"></span>
+        <span class="shape shape-two"></span>
+        <span class="shape shape-three"></span>
+      </div>
+      <div class="hero-content reveal-left">
+        <p class="eyebrow">Professional academic portfolio</p>
+        <h1>Data Communication Assignment</h1>
+        <p class="hero-copy">
+          A modern exploration of communication systems, secure information exchange,
+          and the technologies that connect people, institutions, and ideas.
+        </p>
+        <div class="student-card glass-card" data-tilt>
+          <div>
+            <span class="label">Student</span>
+            <strong>Esther Bimpong</strong>
+          </div>
+          <div>
+            <span class="label">Student ID</span>
+            <strong>PUIS24110009</strong>
+          </div>
+        </div>
+        <div class="hero-metrics" aria-label="Project highlights">
+          <span>5 Topics</span>
+          <span>3D Interface</span>
+          <span>Vanilla JS</span>
+        </div>
+        <div class="hero-actions">
+          <a class="button primary tilt-item" href="#topics" data-tilt>Explore Topics</a>
+          <a class="button secondary tilt-item" href="#resources" data-tilt>View Resources</a>
+        </div>
+      </div>
+      <div class="profile-panel reveal-right glass-card" data-tilt>
+        <div class="profile-image">
+          <img src="Gemini_Generated_Image_y16z9dy16z9dy16z.png" alt="Student portrait of Esther Bimpong">
+          <span class="profile-frame frame-top"></span>
+          <span class="profile-frame frame-bottom"></span>
+        </div>
+        <div class="profile-meta">
+          <p class="eyebrow">Short bio</p>
+          <p>
+            ICT student presenting core data communication concepts through a polished,
+            interactive web experience.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive topic cards. -->
+    <section class="section content-section" id="topics" data-section>
+      <div class="section-heading reveal-up">
+        <p class="eyebrow">Core concepts</p>
+        <h2>Data Communication Topics</h2>
+        <p>Five important ideas that explain how information is transmitted, protected, and distributed.</p>
+      </div>
+      <div class="topics-grid">
+        <article class="topic-card glass-card reveal-left" data-tilt>
+          <span class="topic-icon">01</span>
+          <h3>OSI Model</h3>
+          <p>A seven-layer framework that explains how data travels from an application through a network to another device.</p>
+        </article>
+        <article class="topic-card glass-card reveal-right" data-tilt>
+          <span class="topic-icon">02</span>
+          <h3>Data Communication</h3>
+          <p>The process of exchanging digital or analog information between devices using agreed protocols and media.</p>
+        </article>
+        <article class="topic-card glass-card reveal-left" data-tilt>
+          <span class="topic-icon">03</span>
+          <h3>Telegraph</h3>
+          <p>An early long-distance communication system that used electrical signals and coded pulses to send messages.</p>
+        </article>
+        <article class="topic-card glass-card reveal-right" data-tilt>
+          <span class="topic-icon">04</span>
+          <h3>PGP</h3>
+          <p>Pretty Good Privacy uses encryption and digital signatures to protect email, files, and sensitive messages.</p>
+        </article>
+        <article class="topic-card glass-card reveal-up" data-tilt>
+          <span class="topic-icon">05</span>
+          <h3>Satellites</h3>
+          <p>Orbiting relay systems that support broadcasting, navigation, internet access, and global communication links.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Detailed academic explanations for each topic. -->
+    <section class="section content-section topic-details-section" id="topic-details" data-section>
+      <div class="section-heading reveal-up">
+        <p class="eyebrow">Deeper study</p>
+        <h2>Topic Details</h2>
+        <p>A closer look at the meaning, purpose, and real-world importance of each communication concept.</p>
+      </div>
+      <div class="details-grid">
+        <article class="detail-card glass-card reveal-left" data-tilt>
+          <span class="detail-number">01</span>
+          <h3>OSI Model</h3>
+          <p>
+            The OSI Model divides network communication into seven layers: physical, data link,
+            network, transport, session, presentation, and application. Each layer has a specific
+            role, which makes complex communication easier to design, troubleshoot, and understand.
+          </p>
+          <p>
+            For example, cables and signals belong to the physical layer, IP addressing works at
+            the network layer, and web browsing is handled near the application layer.
+          </p>
+        </article>
+        <article class="detail-card glass-card reveal-right" data-tilt>
+          <span class="detail-number">02</span>
+          <h3>Data Communication</h3>
+          <p>
+            Data communication is the transfer of information between two or more devices through
+            a transmission medium such as copper wire, fiber optic cable, radio waves, or satellite links.
+          </p>
+          <p>
+            A complete communication system needs a sender, message, medium, receiver, and protocol.
+            Protocols are important because they define the rules devices follow to exchange data correctly.
+          </p>
+        </article>
+        <article class="detail-card glass-card reveal-left" data-tilt>
+          <span class="detail-number">03</span>
+          <h3>Telegraph</h3>
+          <p>
+            The telegraph was one of the earliest electrical communication systems. It sent messages
+            as short and long electrical pulses, commonly represented using Morse code.
+          </p>
+          <p>
+            Although it is old technology, the telegraph introduced important communication ideas:
+            encoding messages, transmitting signals over distance, and decoding information at the destination.
+          </p>
+        </article>
+        <article class="detail-card glass-card reveal-right" data-tilt>
+          <span class="detail-number">04</span>
+          <h3>PGP</h3>
+          <p>
+            PGP, or Pretty Good Privacy, protects digital messages using encryption. It combines
+            public-key encryption, private-key decryption, and digital signatures to keep data confidential
+            and prove that a message has not been changed.
+          </p>
+          <p>
+            It is useful in secure email communication, file protection, and situations where privacy,
+            identity, and trust are important.
+          </p>
+        </article>
+        <article class="detail-card glass-card reveal-up" data-tilt>
+          <span class="detail-number">05</span>
+          <h3>Satellites</h3>
+          <p>
+            Communication satellites receive signals from one location on Earth, amplify or process
+            them, and send them back to another location. They make long-distance communication possible
+            even where ground cables are difficult to install.
+          </p>
+          <p>
+            Satellites support television broadcasting, GPS, weather monitoring, internet access,
+            emergency communication, and international telephone links.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Telegraph feature with a CSS/SVG pulse diagram. -->
+    <section class="section split-section" id="telegraph" data-section>
+      <div class="section-copy reveal-left">
+        <p class="eyebrow">Signal history</p>
+        <h2>The Telegraph System</h2>
+        <p>
+          The telegraph transformed communication by converting written messages into
+          electrical pulses. Operators sent coded signals through wires, and receiving
+          stations decoded those pulses into readable text.
+        </p>
+        <p>
+          Its design introduced principles still visible in modern networks: encoding,
+          transmission media, receivers, timing, and error-aware message handling.
+        </p>
+      </div>
+      <div class="telegraph-card glass-card reveal-right" data-tilt>
+        <div class="telegraph-diagram" aria-label="Animated telegraph signal diagram">
+          <div class="station station-left">Sender</div>
+          <svg viewBox="0 0 520 140" role="img" aria-label="Telegraph wire carrying a signal pulse">
+            <path class="wire" d="M40 70 C140 20, 220 120, 320 70 S440 45, 480 70"></path>
+            <circle class="pulse" r="9">
+              <animateMotion dur="2.5s" repeatCount="indefinite" path="M40 70 C140 20, 220 120, 320 70 S440 45, 480 70"></animateMotion>
+            </circle>
+            <g class="signal-bars">
+              <rect x="170" y="52" width="10" height="36" rx="5"></rect>
+              <rect x="196" y="42" width="10" height="56" rx="5"></rect>
+              <rect x="222" y="58" width="10" height="24" rx="5"></rect>
+            </g>
+          </svg>
+          <div class="station station-right">Receiver</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Motivational section for ICT and communication technology. -->
+    <section class="section content-section inspiration" id="inspiration" data-section>
+      <div class="section-heading reveal-up">
+        <p class="eyebrow">Inspiration</p>
+        <h2>Why Data Communication Matters</h2>
+        <p>Reliable communication turns isolated devices into systems that support learning, business, health, and opportunity.</p>
+      </div>
+      <div class="inspiration-grid">
+        <article class="inspiration-card glass-card reveal-left" data-tilt>
+          <h3>Connect People</h3>
+          <p>ICT makes distance less limiting by helping people share knowledge quickly and clearly.</p>
+        </article>
+        <article class="inspiration-card glass-card reveal-up" data-tilt>
+          <h3>Protect Information</h3>
+          <p>Security methods such as encryption preserve privacy and trust in digital communication.</p>
+        </article>
+        <article class="inspiration-card glass-card reveal-right" data-tilt>
+          <h3>Build the Future</h3>
+          <p>Understanding networks prepares students to design stronger, faster, and more inclusive systems.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Resource links and embedded video. -->
+    <section class="section content-section" id="resources" data-section>
+      <div class="section-heading reveal-up">
+        <p class="eyebrow">Submission hub</p>
+        <h2>Resources</h2>
+        <p>Important assignment links, repository references, and an embedded video for learning support.</p>
+      </div>
+      <div class="resources-layout">
+        <div class="resource-links reveal-left">
+          <a class="resource-link glass-card" href="ADVANCED%20DATA%20COMMUNICATION%20-%20Turnitin.pdf" target="_blank" rel="noopener" data-tilt>
+            <span>Assignment Link</span>
+            <strong>Open PDF</strong>
+          </a>
+          <a class="resource-link glass-card" href="ADVANCED%20DATA%20COMMUNICATION%20-%20Turnitin.pdf" target="_blank" rel="noopener" data-tilt>
+            <span>Turnitin Link</span>
+            <strong>Submission PDF</strong>
+          </a>
+          <a class="resource-link glass-card" href="https://github.com/Esmee2022/DataCommunication" target="_blank" rel="noopener" data-tilt>
+            <span>GitHub Repository</span>
+            <strong>Esmee2022/DataCommunication</strong>
+          </a>
+        </div>
+        <article class="video-card glass-card reveal-right" data-tilt>
+          <div class="video-wrapper">
+            <iframe
+              src="https://www.youtube.com/embed/qiQR5rTSshw"
+              title="Data Communication and Networking video"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Esther Bimpong. Data Communication Assignment.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
